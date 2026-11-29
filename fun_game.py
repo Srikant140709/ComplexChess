@@ -1,10 +1,17 @@
 """Standalone Tkinter Cambio game."""
 
+# ENGR 102 | Lab 13 team project | Section: [section number]
+# Assignment team ID: [team ID, if required]
+# Instructor: [instructor name] | Submission date: [YYYY-MM-DD]
+# Team members: Srikant [full name], JT [full name], Jason [full name]
+# Coding attribution: Srikant developed the current game with Codex assistance.
+# JT and Jason's independent code has not been integrated into this file.
+
 import json
 import random
 import tkinter as tk
-from tkinter import messagebox, ttk
 from pathlib import Path
+from tkinter import messagebox, ttk
 
 
 SUITS = ("Clubs", "Diamonds", "Hearts", "Spades")
@@ -14,7 +21,7 @@ MAX_PLAYERS = 6
 
 def setup_game(player_count):
     """Shuffle, deal stable hand slots, and turn up the initial discard."""
-    if not 2 <= player_count <= MAX_PLAYERS:
+    if type(player_count) is not int or not 2 <= player_count <= MAX_PLAYERS:
         raise ValueError(f"Choose 2 to {MAX_PLAYERS} players.")
     deck = [(rank, suit) for suit in SUITS for rank in RANKS]
     deck.extend([("Joker", ""), ("Joker", "")])
