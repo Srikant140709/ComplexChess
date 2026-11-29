@@ -2,3 +2,6 @@
 __pycache__/
 .env
 *.py[cod]
+
+.venv-tk/
+cambio_scores.jsonl
